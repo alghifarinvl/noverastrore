@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ===== SEO ON-PAGE ===== -->
+<title>Novera Store | Fashion Kekinian untuk Outfit Kuliah dan Kerja</title>
+<meta name="description" content="Temukan outfit kuliah, kerja, dan santai yang trendi dengan harga terjangkau di Novera Store. Kemeja oversize, celana kulot, dan koleksi terbaru lainnya.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://noverastore.my.id/">
+<meta name="theme-color" content="#7a1f2b">
+
+<!-- Open Graph (tampilan saat dibagikan di media sosial) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Novera Store">
+<meta property="og:title" content="Novera Store | Fashion Kekinian untuk Outfit Kuliah dan Kerja">
+<meta property="og:description" content="Outfit kuliah, kerja, dan santai yang trendi dengan harga terjangkau.">
+<meta property="og:url" content="https://noverastore.my.id/">
+<!-- TODO: unggah gambar 1200x630 ke folder gambar/, lalu aktifkan baris di bawah -->
+<!-- <meta property="og:image" content="https://noverastore.my.id/gambar/og-novera.jpg"> -->
+
+<!-- TODO: Google Search Console. Ganti KODE_VERIFIKASI dengan kode dari Search Console, lalu hapus tanda komentar -->
+<!-- <meta name="google-site-verification" content="KODE_VERIFIKASI"> -->
+
+<!-- Data terstruktur (schema.org) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://noverastore.my.id/#org",
+      "name": "Novera Store",
+      "url": "https://noverastore.my.id/",
+      "description": "Toko fashion kekinian untuk outfit kuliah, kerja, dan santai."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://noverastore.my.id/#website",
+      "url": "https://noverastore.my.id/",
+      "name": "Novera Store",
+      "inLanguage": "id-ID",
+      "publisher": { "@id": "https://noverastore.my.id/#org" }
+    }
+  ]
+}
+</script>
+
+<!-- TODO: Google Analytics. Ganti G-XXXXXXXXXX dengan ID pengukuran Anda, lalu hapus tanda komentar
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+@font-face{
+  font-family:"Safira March";
+  src:local("Safira March"),local("SafiraMarch"),
+      url("fonts/SafiraMarch.woff2") format("woff2"),
+      url("fonts/SafiraMarch.otf") format("opentype"),
+      url("fonts/SafiraMarch.ttf") format("truetype");
+  font-weight:400;font-style:normal;font-display:swap;
+}
+:root{
+  --maroon:#7a1f2b;
+  --maroon-dark:#5c1420;
+  --blush:#f8f1f0;
+  --rose:#efdede;
+  --line:#e9dddd;
+  --text:#2b2024;
+  --muted:#6d5f63;
+  --head:"Safira March",Georgia,"Times New Roman",serif;
+  --body:"DM Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--text);background:#fff;line-height:1.65;font-size:1rem}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--maroon);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.2;color:var(--maroon)}
+h2{font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:8px}
+.lead{color:var(--muted);max-width:56ch;margin-bottom:32px}
+section{padding:72px 0}
+
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{font-family:var(--head);font-size:1.7rem;color:var(--maroon);text-decoration:none}
+nav ul{display:flex;gap:26px;list-style:none;padding:0}
+nav a{text-decoration:none;font-weight:500;font-size:.95rem;color:var(--text)}
+nav a:hover{color:var(--maroon)}
+
+.hero{background:var(--blush);padding:96px 0 104px;text-align:center}
+.hero h1{font-size:clamp(2.6rem,8vw,5.2rem);max-width:15ch;margin:0 auto 20px}
+.hero p{color:var(--muted);max-width:48ch;margin:0 auto 32px;font-size:1.1rem}
+.btn{display:inline-block;padding:13px 28px;border-radius:2px;font-weight:500;text-decoration:none;border:1.5px solid var(--maroon)}
+.btn-main{background:var(--maroon);color:#fff}
+.btn-main:hover{background:var(--maroon-dark);border-color:var(--maroon-dark)}
+.btn-alt{color:var(--maroon);margin-left:10px}
+.btn-alt:hover{background:var(--maroon);color:#fff}
+
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.cat{display:block;text-decoration:none;padding:28px 22px;border:1px solid var(--line);border-radius:2px}
+.cat h3{font-size:1.5rem;margin-bottom:4px}
+.cat span{color:var(--muted);font-size:.95rem}
+.cat:hover{border-color:var(--maroon);background:var(--blush)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:26px}
+.card .ph{aspect-ratio:3/4;background:var(--blush);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.85rem;text-align:center;padding:12px;margin-bottom:12px}
+.card h3{font-family:var(--body);font-weight:500;font-size:1rem;color:var(--text);line-height:1.4}
+.card .meta{color:var(--muted);font-size:.9rem}
+.price{font-weight:700;color:var(--maroon);margin:4px 0 10px}
+.card a.order{font-weight:500;color:var(--maroon);font-size:.95rem}
+
+.why{background:var(--blush)}
+.why ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px}
+.why li strong{display:block;font-family:var(--head);font-weight:400;color:var(--maroon);font-size:1.4rem;margin-bottom:4px}
+.why li{border-left:2px solid var(--maroon);padding-left:16px;color:var(--muted)}
+
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
+.post{border-top:1px solid var(--maroon);padding-top:16px}
+.post h3{font-size:1.5rem;margin-bottom:6px}
+.post a{text-decoration:none}
+.post a:hover h3{color:var(--maroon-dark);text-decoration:underline}
+.post p{color:var(--muted);font-size:.95rem}
+
+.contact{background:var(--maroon);color:#fff;text-align:center}
+.contact h2{color:#fff}
+.contact p{color:#f0d9dc;margin-bottom:24px}
+.contact .btn-main{background:#fff;color:var(--maroon);border-color:#fff}
+.contact .btn-main:hover{background:var(--rose);border-color:var(--rose)}
+
+footer{padding:28px 0;font-size:.9rem;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+@media (max-width:640px){
+  nav ul{gap:14px}
+  nav a{font-size:.85rem}
+  .btn-alt{margin:10px 0 0}
+  section{padding:52px 0}
+  .hero{padding:68px 0 72px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="/">Novera Store</a>
+    <nav aria-label="Menu utama">
+      <ul>
+        <li><a href="#koleksi">Koleksi</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- H1 hanya satu per halaman -->
+  <section class="hero">
+    <div class="wrap">
+      <h1>Fashion kekinian untuk gaya sehari-hari</h1>
+      <p>Outfit kuliah, kerja, dan santai dengan harga terjangkau. Pilih modelnya, pesan lewat WhatsApp.</p>
+      <a class="btn btn-main" href="#koleksi">Lihat koleksi</a>
+      <a class="btn btn-alt" href="#kontak">Tanya admin</a>
+    </div>
+      </section>
+
+  <section id="kategori">
+    <div class="wrap">
+      <h2>Belanja berdasarkan kategori</h2>
+      <p class="lead">Mulai dari kebutuhan kuliah sampai kerja.</p>
+      <div class="cats">
+        <!-- TODO: nanti ganti href dengan halaman kategori, misalnya /kategori/kemeja/ -->
+        <a class="cat" href="#koleksi"><h3>Kemeja</h3><span>Kemeja oversize dan kemeja polos</span></a>
+        <a class="cat" href="#koleksi"><h3>Celana</h3><span>Celana kulot dan celana kerja</span></a>
+        <a class="cat" href="#koleksi"><h3>Atasan</h3><span>Kaos dan blouse untuk harian</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="koleksi">
+    <div class="wrap">
+      <h2>Koleksi terbaru</h2>
+      <p class="lead">Contoh produk. Ganti nama, harga, dan gambar sesuai barang asli Anda.</p>
+      <div class="grid">
+
+        <!-- TODO: ganti <div class="ph"> dengan: <img src="gambar/kemeja-oversize-hitam.jpg" alt="Kemeja oversize hitam Novera Store" width="600" height="800" loading="lazy"> -->
+        <article class="card">
+          <div class="ph">Foto: kemeja oversize hitam</div>
+          <h3>Kemeja Oversize Hitam</h3>
+          <p class="meta">Katun, all size</p>
+          <p class="price">Rp129.000</p>
+          <a class="order" href="https://wa.me/6281234567890?text=Halo%20Novera%20Store%2C%20saya%20mau%20pesan%20Kemeja%20Oversize%20Hitam">Pesan via WhatsApp</a>
+        </article>
+
+        <article class="card">
+          <div class="ph">Foto: kemeja putih polos</div>
+          <h3>Kemeja Putih Polos</h3>
+          <p class="meta">Cocok untuk kuliah dan kerja</p>
+          <p class="price">Rp119.000</p>
+          <a class="order" href="https://wa.me/6281234567890?text=Halo%20Novera%20Store%2C%20saya%20mau%20pesan%20Kemeja%20Putih%20Polos">Pesan via WhatsApp</a>
+        </article>
+
+        <article class="card">
+          <div class="ph">Foto: celana kulot krem</div>
+          <h3>Celana Kulot Krem</h3>
+          <p class="meta">Bahan jatuh, nyaman dipakai</p>
+          <p class="price">Rp139.000</p>
+          <a class="order" href="https://wa.me/6281234567890?text=Halo%20Novera%20Store%2C%20saya%20mau%20pesan%20Celana%20Kulot%20Krem">Pesan via WhatsApp</a>
+        </article>
+
+        <article class="card">
+          <div class="ph">Foto: blouse navy</div>
+          <h3>Blouse Navy Lengan Panjang</h3>
+          <p class="meta">Untuk tampilan rapi</p>
+          <p class="price">Rp149.000</p>
+          <a class="order" href="https://wa.me/6281234567890?text=Halo%20Novera%20Store%2C%20saya%20mau%20pesan%20Blouse%20Navy">Pesan via WhatsApp</a>
+        </article>
+
+        <article class="card">
+          <div class="ph">Foto: kaos boxy</div>
+          <h3>Kaos Boxy Abu Muda</h3>
+          <p class="meta">Katun combed 24s</p>
+          <p class="price">Rp89.000</p>
+          <a class="order" href="https://wa.me/6281234567890?text=Halo%20Novera%20Store%2C%20saya%20mau%20pesan%20Kaos%20Boxy%20Abu%20Muda">Pesan via WhatsApp</a>
+        </article>
+
+        <article class="card">
+          <div class="ph">Foto: celana kerja hitam</div>
+          <h3>Celana Kerja Hitam</h3>
+          <p class="meta">Potongan lurus</p>
+          <p class="price">Rp159.000</p>
+          <a class="order" href="https://wa.me/6281234567890?text=Halo%20Novera%20Store%2C%20saya%20mau%20pesan%20Celana%20Kerja%20Hitam">Pesan via WhatsApp</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="why">
+    <div class="wrap">
+      <h2>Kenapa belanja di Novera Store</h2>
+      <p class="lead">Dibuat untuk anak muda yang butuh outfit praktis tanpa bikin dompet kosong.</p>
+      <ul>
+        <li><strong>Harga terjangkau</strong>Koleksi mulai dari puluhan ribu rupiah.</li>
+        <li><strong>Mudah dipadukan</strong>Warna netral yang cocok untuk kuliah, kerja, dan nongkrong.</li>
+        <li><strong>Pesan lewat WhatsApp</strong>Tanya ukuran dan stok langsung ke admin.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="blog">
+    <div class="wrap">
+      <h2>Inspirasi outfit</h2>
+      <p class="lead">Tips berpakaian dari tim Novera Store.</p>
+      <div class="posts">
+        <!-- TODO: buat file blog/outfit-kuliah-simpel.html dan seterusnya, lalu link ini akan aktif -->
+        <article class="post">
+          <a href="/blog/outfit-kuliah-simpel.html"><h3>Outfit kuliah simpel untuk harian</h3></a>
+          <p>Padu padan atasan dan celana yang nyaman, rapi, dan tidak ribet.</p>
+        </article>
+        <article class="post">
+          <a href="/blog/cara-mix-and-match-kemeja-oversize.html"><h3>Cara mix and match kemeja oversize</h3></a>
+          <p>Lima gaya berbeda dari satu kemeja oversize.</p>
+        </article>
+        <article class="post">
+          <a href="/blog/outfit-kerja-kekinian.html"><h3>Outfit kerja kekinian yang tetap sopan</h3></a>
+          <p>Pilihan busana kantor untuk pekerja muda.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontak" class="contact">
+    <div class="wrap">
+      <h2>Hubungi Novera Store</h2>
+      <p>Mau tanya ukuran, stok, atau pengiriman? Admin siap membantu.</p>
+      <a class="btn btn-main" href="https://wa.me/6281234567890">Chat WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Novera Store</span>
+    <span>noverastore.my.id</span>
+  </div>
+</footer>
+
+</body>
+</html>
