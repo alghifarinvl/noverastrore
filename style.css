@@ -1,0 +1,58 @@
+:root{--maroon:#7a1f2b;--dark:#5c1420;--bg:#f8f1f0;--text:#2b2024;--muted:#76696c;--line:#eadede}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:var(--text);background:#fff;line-height:1.6}
+img{width:100%;display:block}
+.wrap{max-width:1100px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+.bar{height:72px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:'Playfair Display',serif;font-size:28px;color:var(--maroon);text-decoration:none}
+nav ul{display:flex;list-style:none;gap:28px}
+nav a{text-decoration:none;color:var(--text);font-size:14px}
+nav a:hover{color:var(--maroon)}
+.hero{background:var(--bg);padding:110px 20px;text-align:center}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(38px,7vw,70px);color:var(--maroon);font-weight:400;max-width:750px;margin:auto auto 20px}
+.hero p{color:var(--muted);max-width:520px;margin:0 auto 30px}
+.btn{display:inline-block;padding:13px 28px;text-decoration:none;border:1px solid var(--maroon);transition:.3s}
+.btn-main{background:var(--maroon);color:#fff}
+.btn-main:hover{background:var(--dark)}
+.btn-alt{color:var(--maroon);margin-left:8px}
+.btn-alt:hover{background:var(--maroon);color:#fff}
+section{padding:75px 0}
+h2{font-family:'Playfair Display',serif;color:var(--maroon);font-size:38px;font-weight:400;margin-bottom:10px}
+.lead{color:var(--muted);margin-bottom:35px}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cat{padding:30px 20px;border:1px solid var(--line);text-decoration:none;transition:.3s;display:block}
+.cat:hover,.cat.on{background:var(--bg);border-color:var(--maroon)}
+.cat h3{color:var(--maroon);font-family:'Playfair Display',serif;font-size:24px;font-weight:400}
+.cat span{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px;align-items:start;max-width:950px;margin:0 auto}
+.card{min-width:0;overflow:hidden}
+.card img{height:300px;object-fit:contain;object-position:center;background:#f8f1f0;padding:8px;margin-bottom:12px;border:1px solid var(--line)}
+.card img:hover{opacity:.9}
+.card h3{font-size:16px;font-weight:500;margin-bottom:4px}
+.meta{font-size:13px;color:var(--muted)}
+.price{color:var(--maroon);font-weight:700;margin:7px 0 12px}
+.order{display:inline-block;color:var(--maroon);font-size:13px;font-weight:700;text-decoration:none;border-bottom:1px solid var(--maroon)}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:14px}
+.crumb a{color:var(--maroon)}
+.page-top{background:var(--bg);padding:60px 0 50px}
+.page-top h1{font-family:'Playfair Display',serif;font-size:clamp(36px,6vw,56px);color:var(--maroon);font-weight:400}
+.page-top p{color:var(--muted);max-width:560px}
+.why{background:var(--bg)}
+.why ul{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;list-style:none}
+.why li{border-left:2px solid var(--maroon);padding-left:16px;color:var(--muted)}
+.why strong{display:block;font-family:'Playfair Display',serif;font-size:22px;color:var(--maroon);font-weight:400}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.post{border-top:1px solid var(--maroon);padding-top:18px}
+.post h3{font-family:'Playfair Display',serif;font-weight:400;font-size:23px;color:var(--maroon);margin-bottom:8px}
+.post a{text-decoration:none}
+.post p{color:var(--muted);font-size:14px}
+.contact{background:var(--maroon);color:#fff;text-align:center}
+.contact h2{color:#fff}
+.contact p{color:#f0d9dc;margin-bottom:25px}
+.contact .btn{background:#fff;color:var(--maroon);border-color:#fff}
+footer{padding:25px 0;color:var(--muted);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:700px){.bar{height:auto;min-height:70px;flex-wrap:wrap;padding:12px 0}nav ul{gap:15px}.cats,.grid,.why ul,.posts{grid-template-columns:repeat(2,minmax(0,1fr))}.card img{height:250px}section{padding:55px 0}.hero{padding:75px 15px}}
+@media(max-width:450px){.card img{height:200px}nav a{font-size:12px}h2{font-size:31px}}
